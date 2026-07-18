@@ -60,3 +60,23 @@ README.md                -> this file
 
 ---
 Made as part of #codevedx internship task.
+
+
+---
+
+# Password Generator & Strength Checker
+
+A console based Python tool that generates secure, customizable passwords and also checks how strong an existing password is. Built as Project 2 for the CodeVedX Python Programming Internship.
+
+## Features
+
+- Generate a random password with custom length
+- Choose character types (uppercase, lowercase, numbers, special characters)
+- Check any password's strength rating (Weak / Medium / Strong)
+- Get suggestions to improve weak passwords
+
+## Tech used
+
+- Python 3
+- `random` and `string` modules (built-in)
+
